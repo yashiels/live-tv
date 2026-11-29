@@ -22,6 +22,7 @@ PLATFORM_GUIDES = {
     "stvp": "https://i.mjh.nz/SamsungTVPlus/all.xml.gz",
     "plex": "https://i.mjh.nz/Plex/all.xml.gz",
     "roku": "https://i.mjh.nz/Roku/all.xml.gz",
+    "epgshare": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
 }
 GUIDE_DAYS = 2
 SAST = dt.timezone(dt.timedelta(hours=2))

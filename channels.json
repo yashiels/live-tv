@@ -6,23 +6,8 @@
     {"id": "SABCNews.za", "dstv": "404", "geo": true}
   ],
   "Kids": [
-    {"id": "DisneyChannel.us", "open": true},
-    {"id": "DisneyJunior.us", "open": true},
-    {"id": "DisneyXD.us", "open": true}
-  ],
-  "Indian": [
-    {"id": "AndTV.in", "epg": ["stvp", "GB800002OP"]},
-    {"id": "B4UMovies.in", "epg": ["stvp", "IN3900016WI"]},
-    {"id": "B4UKadak.in", "epg": ["stvp", "IN39000187Z"]},
-    {"id": "Pitaara.in", "epg": ["stvp", "IN1700002C8"]},
-    {"id": "TheMovieClub.in", "epg": ["stvp", "IN38000072R"]},
-    {"id": "NHTamilGold.in", "epg": ["stvp", "IN400061DB"]},
-    {"id": "SouthStation.in", "epg": ["stvp", "IN3800008CX"]}
-  ],
-  "Movies": [
-    {"id": "Cinevault80s.us"},
-    {"id": "ARTFLIXMovieClassics.us", "epg": ["roku", "205560cb5f4b7d87ad7073c53a81f931"]},
-    {"id": "MovieSphere.us", "epg": ["plex", "608049aefa2b8ae93c2c3a63-6623c8ffed4918437ed56ec4"]},
-    {"id": "HallmarkMoviesMore.us", "epg": ["plex", "6a1610bebdf296985fd95603-6244cf3c742b0d58cd4f2514"]}
+    {"id": "DisneyChannel.us", "open": true, "epg": ["epgshare", "Disney.Channel.HD.us2"]},
+    {"id": "DisneyJunior.us", "open": true, "epg": ["epgshare", "Disney.Junior.HD.us2"]},
+    {"id": "DisneyXD.us", "open": true, "epg": ["epgshare", "Disney.XD.HD.us2"]}
   ]
 }
