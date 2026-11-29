@@ -5,9 +5,40 @@
     {"id": "SABC3.za", "dstv": "193", "geo": true},
     {"id": "SABCNews.za", "dstv": "404", "geo": true}
   ],
+  "Local": [
+    {"id": "SowetoTV.za", "dstv": "251", "open": true},
+    {"id": "1KZNTV.za", "dstv": "261", "open": true},
+    {"id": "TshwaneTV.za", "dstv": "262", "open": true},
+    {"id": "CapeTownTV.za", "dstv": "263", "open": true}
+  ],
+  "News": [
+    {"id": "BBCNews.uk", "feed": "Africa", "dstv": "400", "open": true},
+    {"id": "CNNInternational.us", "feed": "Europe", "dstv": "401", "open": true},
+    {"id": "SkyNews.ie", "dstv": "402", "open": true},
+    {"id": "AlJazeera.qa", "feed": "English", "dstv": "406", "open": true},
+    {"id": "Euronews.pl", "feed": "FAST", "dstv": "414", "open": true},
+    {"id": "France24.fr", "feed": "English", "dstv": "415", "open": true}
+  ],
   "Kids": [
     {"id": "DisneyChannel.us", "open": true, "epg": ["epgshare", "Disney.Channel.HD.us2"]},
     {"id": "DisneyJunior.us", "open": true, "epg": ["epgshare", "Disney.Junior.HD.us2"]},
-    {"id": "DisneyXD.us", "open": true, "epg": ["epgshare", "Disney.XD.HD.us2"]}
+    {"id": "DisneyXD.us", "open": true, "epg": ["epgshare", "Disney.XD.HD.us2"]},
+    {"id": "Nicktoons.us", "feed": "East", "open": true, "epg": ["epgshare", "Nicktoons.us2"]}
+  ],
+  "Documentary": [
+    {"id": "WildEarth.za", "dstv": "183", "open": true},
+    {"id": "BBCEarth.uk", "feed": "US", "open": true, "epg": ["roku", "41a03e0853d45c06bdfdedc5d26b78d8"]},
+    {"id": "AnimalPlanet.us", "feed": "East", "open": true, "epg": ["epgshare", "Animal.Planet.HD.us2"]},
+    {"id": "FoodNetwork.us", "feed": "East", "open": true, "epg": ["epgshare", "Food.Network.HD.us2"]},
+    {"id": "HGTV.nz", "open": true, "epg": ["epgshare_nz", "HGTV.nz"]}
+  ],
+  "Entertainment": [
+    {"id": "MTV.us", "feed": "East", "open": true, "epg": ["epgshare", "MTV.-.Music.Television.HD.us2"]},
+    {"id": "Bravo.us", "feed": "East", "open": true, "epg": ["epgshare", "Bravo.HD.us2"]},
+    {"id": "ComedyCentral.us", "feed": "CA", "open": true, "epg": ["roku", "3d3f3113ff49ca22c3ad51ee00fe7e9d"]}
+  ],
+  "Sport": [
+    {"id": "ESPN.us", "feed": "HD", "open": true, "epg": ["epgshare", "ESPN.HD.us2"]},
+    {"id": "ESPN2.us", "feed": "HD", "open": true, "epg": ["epgshare", "ESPN2.HD.us2"]}
   ]
 }
