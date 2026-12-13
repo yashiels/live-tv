@@ -25,7 +25,7 @@ PLATFORM_GUIDES = {
     "epgshare": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
     "epgshare_nz": "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz",
 }
-GUIDE_DAYS = 2
+GUIDE_DAYS = 4
 SAST = dt.timezone(dt.timedelta(hours=2))
 TRUSTED_DOMAINS = ("amagi.tv", "wurl.tv", "wurl.com")
 TRUSTED_HOSTS = {
@@ -168,7 +168,14 @@ def dstv_programmes(selected):
     programmes = {}
     for offset in range(GUIDE_DAYS):
         day = (today + dt.timedelta(days=offset)).isoformat()
-        for channel in json.loads(fetch(DSTV_GUIDE.format(day=day)))["Channels"]:
+        try:
+            data = json.loads(fetch(DSTV_GUIDE.format(day=day)))
+        except (OSError, json.JSONDecodeError) as error:
+            if offset == 0:
+                raise
+            print(f"DStv guide for {day}: {error}", file=sys.stderr)
+            continue
+        for channel in data["Channels"]:
             channel_id = wanted.get(str(channel.get("Number")))
             if not channel_id:
                 continue
